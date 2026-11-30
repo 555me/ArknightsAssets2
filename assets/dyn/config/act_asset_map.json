@@ -67,6 +67,10 @@
         "resPath": "Activity/[UC]act50side/Prefabs/ZoneMaps/zone_map_act50side_zone1",
         "activity": "act50side"
       },
+      "act24sre_zone1": {
+        "resPath": "Activity/[UC]act24sre/ZoneMap/zone_map_act24sre_zone1",
+        "activity": "act24sre"
+      },
       "permanent_sidestory_3_zone1": {
         "resPath": "Retro/permanent_sidestory_3_Code_Of_Brawl/zone_map_permanent_sidestory_3_zone1",
         "activity": "permanent_sidestory_3_code_of_brawl"
@@ -81,6 +85,10 @@
       "act50side": {
         "resPath": "Activity/[UC]act50side/Prefabs/BattleFinish/act50side_battle_finish_view",
         "activity": "act50side"
+      },
+      "act24sre": {
+        "resPath": "Activity/[UC]act24sre/Prefabs/BattleFinish/act24sre_battle_finish_view",
+        "activity": "act24sre"
       }
     },
     "TEMPLATE_SHOP": {
@@ -117,11 +125,24 @@
         "activity": "act4mainss"
       }
     },
-    "BATTLE": {},
+    "BATTLE": {
+      "act24sre_battle_camera_plugin": {
+        "resPath": "Activity/[UC]act24sre/Prefabs/Battle/act24sre_battle_asset_holder",
+        "activity": "act24sre"
+      },
+      "act24sre_battle_ui_plugin": {
+        "resPath": "Activity/[UC]act24sre/Prefabs/Battle/act24sre_battle_asset_holder",
+        "activity": "act24sre"
+      }
+    },
     "SQUAD_HOME_PLUGIN": {
       "act50side": {
         "resPath": "Activity/[UC]act50side/Prefabs/BattleTrap/act50side_squad_plugin_view",
         "activity": "act50side"
+      },
+      "act24sre": {
+        "resPath": "Activity/[UC]act24sre/Prefabs/BattleTrap/act24sre_squad_plugin_view",
+        "activity": "act24sre"
       }
     },
     "HOME_TOPBAR": {},
@@ -135,6 +156,10 @@
       "act50side": {
         "resPath": "Activity/[UC]act50side/Prefabs/StagePreviewPlugin/act50side_stage_preview_plugin_holder",
         "activity": "act50side"
+      },
+      "act24sre": {
+        "resPath": "Activity/[UC]act24sre/Prefabs/StagePreviewPlugin/act24sre_stage_preview_plugin_holder",
+        "activity": "act24sre"
       }
     },
     "TEMPLATE_TRAP_VIEW": {
